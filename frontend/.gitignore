@@ -1,0 +1,13 @@
+# ── Dependencias ──────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Build de producción (se genera, no se guarda) ─────────────────────────────
+dist/
+
+# ── Variables de entorno (pueden contener URLs o claves privadas) ─────────────
+.env
+.env.local
+.env.*.local
+
+# ── Caché de Vite ─────────────────────────────────────────────────────────────
+.vite/
